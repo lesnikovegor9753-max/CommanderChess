@@ -1,0 +1,1 @@
+enum Terrain { LAND, RIVER, FORD, SEA }
